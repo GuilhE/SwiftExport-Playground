@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.5.0-RC"
+kotlin = "2.5.0"
 kotlinxCoroutines = "1.11.0"
 
 [libraries]
